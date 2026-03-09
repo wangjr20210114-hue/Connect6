@@ -1,0 +1,57 @@
+﻿  main.cpp
+C:\Users\wangjr\Desktop\保研学校\中科院软件所\王俊然-吉林大学\王俊然-吉林大学-代表性成果\Connect6666\button.h(32,55): warning C4244: “=”: 从“double”转换到“int”，可能丢失数据
+  (编译源文件“main.cpp”)
+  
+C:\Users\wangjr\Desktop\保研学校\中科院软件所\王俊然-吉林大学\王俊然-吉林大学-代表性成果\Connect6666\button.h(87,95): warning C4244: “初始化”: 从“float”转换到“int”，可能丢失数据
+  (编译源文件“main.cpp”)
+  
+C:\Users\wangjr\Desktop\保研学校\中科院软件所\王俊然-吉林大学\王俊然-吉林大学-代表性成果\Connect6666\button.h(184,25): warning C4244: “初始化”: 从“float”转换到“int”，可能丢失数据
+  (编译源文件“main.cpp”)
+  
+C:\Users\wangjr\Desktop\保研学校\中科院软件所\王俊然-吉林大学\王俊然-吉林大学-代表性成果\Connect6666\button.h(185,26): warning C4244: “初始化”: 从“float”转换到“int”，可能丢失数据
+  (编译源文件“main.cpp”)
+  
+C:\Users\wangjr\Desktop\保研学校\中科院软件所\王俊然-吉林大学\王俊然-吉林大学-代表性成果\Connect6666\button.h(204,31): warning C4244: “参数”: 从“float”转换到“int”，可能丢失数据
+  (编译源文件“main.cpp”)
+  
+C:\Users\wangjr\Desktop\保研学校\中科院软件所\王俊然-吉林大学\王俊然-吉林大学-代表性成果\Connect6666\textbox.h(49,32): warning C4267: “=”: 从“size_t”转换到“int”，可能丢失数据
+  (编译源文件“main.cpp”)
+  
+C:\Users\wangjr\Desktop\保研学校\中科院软件所\王俊然-吉林大学\王俊然-吉林大学-代表性成果\Connect6666\textbox.h(91,36): warning C4267: “=”: 从“size_t”转换到“int”，可能丢失数据
+  (编译源文件“main.cpp”)
+  
+C:\Users\wangjr\Desktop\保研学校\中科院软件所\王俊然-吉林大学\王俊然-吉林大学-代表性成果\Connect6666\textbox.h(111,40): warning C4267: “=”: 从“size_t”转换到“int”，可能丢失数据
+  (编译源文件“main.cpp”)
+  
+C:\Users\wangjr\Desktop\保研学校\中科院软件所\王俊然-吉林大学\王俊然-吉林大学-代表性成果\Connect6666\bot.h(1,1): warning C4819: 该文件包含不能在当前代码页(936)中表示的字符。请将该文件保存为 Unicode 格式以防止数据丢失
+  (编译源文件“main.cpp”)
+  
+C:\Users\wangjr\Desktop\保研学校\中科院软件所\王俊然-吉林大学\王俊然-吉林大学-代表性成果\Connect6666\bot.h(748,1): warning C4819: 该文件包含不能在当前代码页(936)中表示的字符。请将该文件保存为 Unicode 格式以防止数据丢失
+  (编译源文件“main.cpp”)
+  
+C:\Users\wangjr\Desktop\保研学校\中科院软件所\王俊然-吉林大学\王俊然-吉林大学-代表性成果\Connect6666\bot.h(786,21): warning C4267: “初始化”: 从“size_t”转换到“int”，可能丢失数据
+  (编译源文件“main.cpp”)
+  
+C:\Users\wangjr\Desktop\保研学校\中科院软件所\王俊然-吉林大学\王俊然-吉林大学-代表性成果\Connect6666\bot.h(1110,12): warning C4267: “初始化”: 从“size_t”转换到“int”，可能丢失数据
+  (编译源文件“main.cpp”)
+  
+C:\Users\wangjr\Desktop\保研学校\中科院软件所\王俊然-吉林大学\王俊然-吉林大学-代表性成果\Connect6666\bot.h(1631,1): warning C4819: 该文件包含不能在当前代码页(936)中表示的字符。请将该文件保存为 Unicode 格式以防止数据丢失
+  (编译源文件“main.cpp”)
+  
+C:\Users\wangjr\Desktop\保研学校\中科院软件所\王俊然-吉林大学\王俊然-吉林大学-代表性成果\Connect6666\widget.h(62,24): warning C4244: “初始化”: 从“double”转换到“int”，可能丢失数据
+  (编译源文件“main.cpp”)
+  
+C:\Users\wangjr\Desktop\保研学校\中科院软件所\王俊然-吉林大学\王俊然-吉林大学-代表性成果\Connect6666\widget.h(845,57): warning C4267: “=”: 从“size_t”转换到“int”，可能丢失数据
+  (编译源文件“main.cpp”)
+  
+C:\Users\wangjr\Desktop\保研学校\中科院软件所\王俊然-吉林大学\王俊然-吉林大学-代表性成果\Connect6666\widget.h(899,52): warning C4267: “=”: 从“size_t”转换到“int”，可能丢失数据
+  (编译源文件“main.cpp”)
+  
+  正在生成代码
+C:\Users\wangjr\Desktop\保研学校\中科院软件所\王俊然-吉林大学\王俊然-吉林大学-代表性成果\Connect6666\bot.h(1618): warning C4715: “weightImpact”: 不是所有的控件路径都返回值
+C:\Users\wangjr\Desktop\保研学校\中科院软件所\王俊然-吉林大学\王俊然-吉林大学-代表性成果\Connect6666\bot.h(1282): warning C4715: “EasyChess::change”: 不是所有的控件路径都返回值
+  1166 of 1182 functions (98.6%) were compiled, the rest were copied from previous compilation.
+    10 functions were new in current compilation
+    1 functions had inline decision re-evaluated but remain unchanged
+  已完成代码的生成
+  Connect6666.vcxproj -> C:\Users\wangjr\Desktop\保研学校\中科院软件所\王俊然-吉林大学\王俊然-吉林大学-代表性成果\Connect6666\x64\Release\Connect6666.exe

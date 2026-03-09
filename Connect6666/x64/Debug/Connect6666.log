@@ -1,0 +1,57 @@
+﻿  main.cpp
+D:\repos\Connect6666\button.h(32,55): warning C4244: “=”: 从“double”转换到“int”，可能丢失数据
+  (编译源文件“main.cpp”)
+  
+D:\repos\Connect6666\button.h(87,95): warning C4244: “初始化”: 从“float”转换到“int”，可能丢失数据
+  (编译源文件“main.cpp”)
+  
+D:\repos\Connect6666\button.h(184,25): warning C4244: “初始化”: 从“float”转换到“int”，可能丢失数据
+  (编译源文件“main.cpp”)
+  
+D:\repos\Connect6666\button.h(185,26): warning C4244: “初始化”: 从“float”转换到“int”，可能丢失数据
+  (编译源文件“main.cpp”)
+  
+D:\repos\Connect6666\button.h(204,31): warning C4244: “参数”: 从“float”转换到“int”，可能丢失数据
+  (编译源文件“main.cpp”)
+  
+D:\repos\Connect6666\textbox.h(49,32): warning C4267: “=”: 从“size_t”转换到“int”，可能丢失数据
+  (编译源文件“main.cpp”)
+  
+D:\repos\Connect6666\textbox.h(90,36): warning C4267: “=”: 从“size_t”转换到“int”，可能丢失数据
+  (编译源文件“main.cpp”)
+  
+D:\repos\Connect6666\textbox.h(110,40): warning C4267: “=”: 从“size_t”转换到“int”，可能丢失数据
+  (编译源文件“main.cpp”)
+  
+D:\repos\Connect6666\bot.h(1,1): warning C4819: 该文件包含不能在当前代码页(936)中表示的字符。请将该文件保存为 Unicode 格式以防止数据丢失
+  (编译源文件“main.cpp”)
+  
+D:\repos\Connect6666\bot.h(703,22): warning C4267: “初始化”: 从“size_t”转换到“int”，可能丢失数据
+  (编译源文件“main.cpp”)
+  
+D:\repos\Connect6666\bot.h(713,21): warning C4267: “初始化”: 从“size_t”转换到“int”，可能丢失数据
+  (编译源文件“main.cpp”)
+  
+D:\repos\Connect6666\bot.h(736,1): warning C4819: 该文件包含不能在当前代码页(936)中表示的字符。请将该文件保存为 Unicode 格式以防止数据丢失
+  (编译源文件“main.cpp”)
+  
+D:\repos\Connect6666\widget.h(53,24): warning C4244: “初始化”: 从“double”转换到“int”，可能丢失数据
+  (编译源文件“main.cpp”)
+  
+D:\repos\Connect6666\widget.h(744,59): warning C4474: fprintf: 格式字符串中传递的参数太多
+  (编译源文件“main.cpp”)
+      D:\repos\Connect6666\widget.h(744,59):
+      占位符和其参数预计 0 可变参数，但提供的却是 1 参数
+  
+D:\repos\Connect6666\widget.h(746,59): warning C4474: fprintf: 格式字符串中传递的参数太多
+  (编译源文件“main.cpp”)
+      D:\repos\Connect6666\widget.h(746,59):
+      占位符和其参数预计 0 可变参数，但提供的却是 1 参数
+  
+D:\repos\Connect6666\widget.h(747,60): warning C4474: fprintf: 格式字符串中传递的参数太多
+  (编译源文件“main.cpp”)
+      D:\repos\Connect6666\widget.h(747,60):
+      占位符和其参数预计 0 可变参数，但提供的却是 1 参数
+  
+D:\repos\Connect6666\bot.h(1005,1): warning C4715: “EasyChess::change”: 不是所有的控件路径都返回值
+  Connect6666.vcxproj -> D:\repos\Connect6666\x64\Debug\Connect6666.exe
